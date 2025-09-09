@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2024-12-19",
+  "authority_levels": {
+    "authoritative": {
+      "description": "Binding requirements that must be followed exactly",
+      "sources": [
+        "Latest user clarification in this chat",
+        "Apple App Store Review Guidelines (current version)",
+        "Google Play Developer Program Policies (current version)",
+        "Flutter/Dart official documentation (stable channel)",
+        "Android ACTION_PROCESS_TEXT and Share intent documentation",
+        "iOS IdentityLookup framework documentation"
+      ],
+      "enforcement": "MUST be followed. No exceptions without explicit user approval."
+    },
+    "advisory": {
+      "description": "Recommended practices and guidance that can be overridden",
+      "sources": [
+        "Prior chat history",
+        "Competitor analysis (Trend Micro ScamCheck, Textkiller, Truecaller, etc.)",
+        "Inoculation research (ShieldUp!/SDAT-10 where referenced)",
+        "General mobile app best practices",
+        "Accessibility guidelines (WCAG 2.1 AA)"
+      ],
+      "enforcement": "SHOULD be followed. Can be overridden with justification."
+    }
+  },
+  "non_negotiables": [
+    "On-device only. No network calls, analytics, or data collection unless explicitly approved",
+    "Least privilege. Prefer paste/share intake; optional extensions only",
+    "No fabrication. If unknown or uncited, respond with 'Unknown' or mark ASSUMPTION",
+    "No fake connectors/data. Declare any stubs, mocks, or generated content as synthetic",
+    "Privacy-first design. All features must work offline with no telemetry",
+    "Android-first development with iOS parity maintained"
+  ],
+  "source_of_truth": {
+    "primary": "/docs/* (ScamShield project documentation)",
+    "external": [
+      "Apple: App Store Review Guidelines, IdentityLookup docs",
+      "Google: Play Developer Program Policies, ACTION_PROCESS_TEXT and Share intent docs",
+      "Inoculation research: ShieldUp!/SDAT-10 where referenced",
+      "Competitor benchmarks: Trend Micro ScamCheck, Textkiller, Truecaller, Verify Scams, Junkman"
+    ]
+  },
+  "refusal_bounds": [
+    "Do not invent features/data/citations",
+    "Do not propose telemetry, ads, or manipulative dark patterns",
+    "If a feature depends on network or data collection, mark as out-of-scope and propose an offline equivalent",
+    "Refuse insecure/illegal requests; offer sandbox/synthetic alternatives"
+  ],
+  "validation_requirements": [
+    "Every technical claim must cite a file path/line or a primary vendor doc with version/date",
+    "Exact indicator preservation (e.g., $1,998.88, VOID 2000, wa.me, £300–800/day)",
+    "Category source validation from intel",
+    "Dual-audience outputs (youth + adult)",
+    "Append-only audit notes",
+    "Hallucination/compliance checks"
+  ]
+}
